@@ -8,7 +8,10 @@ extra_css = ["assets/stylesheets/banco.css"]
 nav = [
     { "Inicio" = "index.md" },
     { "Servicios de red" = "asignaturas/servicios-de-red-e-internet.md" },
-    { "Bases de datos" = "asignaturas/administracion-de-sgbd.md" },
+    { "Bases de datos" = [
+        { "Índice de la asignatura" = "asignaturas/administracion-de-sgbd.md" },
+        "asignaturas/sgbd/unidad-1.md",
+    ] },
     { "Seguridad" = "asignaturas/seguridad-y-alta-disponibilidad.md" },
     { "Sistemas operativos" = "asignaturas/administracion-de-sistemas-operativos.md" },
 ]
