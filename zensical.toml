@@ -1,0 +1,39 @@
+[project]
+site_name = "Banco de Conocimientos | 2.º ASIR"
+site_description = "Apuntes, prácticas y documentación técnica de 2.º ASIR."
+site_url = "https://adriguerretirado-stack.github.io/banco-conocimientos/"
+repo_url = "https://github.com/adriguerretirado-stack/banco-conocimientos"
+repo_name = "GitHub"
+extra_css = ["assets/stylesheets/banco.css"]
+nav = [
+    { "Inicio" = "index.md" },
+    { "Servicios de red" = "asignaturas/servicios-de-red-e-internet.md" },
+    { "Bases de datos" = "asignaturas/administracion-de-sgbd.md" },
+    { "Seguridad" = "asignaturas/seguridad-y-alta-disponibilidad.md" },
+    { "Sistemas operativos" = "asignaturas/administracion-de-sistemas-operativos.md" },
+]
+
+[project.theme]
+language = "es"
+
+features = [
+    "navigation.tabs",
+    "navigation.top",
+    "content.code.copy",
+]
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+primary = "indigo"
+accent = "blue"
+toggle.icon = "lucide/moon"
+toggle.name = "Activar modo oscuro"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+primary = "indigo"
+accent = "blue"
+toggle.icon = "lucide/sun"
+toggle.name = "Activar modo claro"

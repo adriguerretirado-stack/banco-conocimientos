@@ -1,0 +1,27 @@
+.md-typeset .banco-intro {
+  padding: clamp(1rem, 3vw, 2rem);
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-inline-start: 0.25rem solid var(--md-typeset-a-color);
+  border-radius: 0.5rem;
+  background: color-mix(in srgb, var(--md-typeset-a-color) 7%, var(--md-default-bg-color));
+}
+
+.md-typeset .banco-intro p {
+  margin: 0;
+  max-width: 62ch;
+}
+
+.md-typeset .banco-intro p + p {
+  margin-top: 0.5rem;
+}
+
+.md-typeset .grid.cards > ul > li {
+  display: flex;
+  align-items: center;
+  border-radius: 0.5rem;
+}
+
+.md-typeset .grid.cards > ul > li:focus-within {
+  outline: 2px solid var(--md-typeset-a-color);
+  outline-offset: 2px;
+}
