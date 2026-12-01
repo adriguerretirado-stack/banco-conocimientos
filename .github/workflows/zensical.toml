@@ -1,0 +1,19 @@
+[project]
+site_name = "Banco de Conocimientos | 2.º ASIR"
+site_description = "Apuntes, prácticas y documentación técnica de 2.º ASIR."
+site_url = "https://adriguerretirado-stack.github.io/banco-conocimientos/"
+
+[project.theme]
+language = "es"
+
+features = [
+    "navigation.tabs",
+    "navigation.sections",
+    "navigation.top",
+    "content.code.copy",
+]
+
+[project.theme.palette]
+scheme = "slate"
+primary = "indigo"
+accent = "blue"
